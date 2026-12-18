@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Akhila Yadav 👋
 
-<!--
-**Akhila-yadav-da/Akhila-yadav-da** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Analyst | SQL | Power BI | Python | Excel
 
-Here are some ideas to get you started:
+## About Me
+I enjoy turning raw data into clear insights. I am building practical projects to strengthen my skills in SQL, data analysis and visualization.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- **Database:** MySQL
+- **Analysis:** SQL, Data Analysis
+- **Visualization:** Power BI, Excel
+- **Programming:** Python 
+- **Tools:** MySQL Workbench, GitHub
+
+## Featured Projects
+- [Hotel Reservation Analytics (SQL)](https://github.com/Akhila-yadav-da/Hotel-Reservation-Analytics-sql): Analyzed bookings, cancellations, revenue and staff performance across 6 tables using MySQL (JOINs, CTE, window functions)
+
+## Connect With Me
+- LinkedIn: [linkedin.com/in/akhilayadav13](https://www.linkedin.com/in/akhilayadav13)
+- Email: [akhilayadav649@gmail.com](mailto:akhilayadav649@gmail.com)
