@@ -14,6 +14,7 @@ I enjoy turning raw data into clear insights. I am building practical projects t
 
 ## Featured Projects
 - [Hotel Reservation Analytics (SQL)](https://github.com/Akhila-yadav-da/Hotel-Reservation-Analytics-sql): Analyzed bookings, cancellations, revenue and staff performance across 6 tables using MySQL (JOINs, CTE, window functions)
+- [Last Mile Delivery Analytics (Power BI)](https://github.com/Akhila-yadav-da/last-mile-delivery-powerbi): 6-page interactive dashboard on 3,000 orders and 3,500 deliveries covering delivery demand, customer behaviour, success rate (73.74%), driver and vehicle performance and delivery problems
 
 ## Connect With Me
 - LinkedIn: [linkedin.com/in/akhilayadav13](https://www.linkedin.com/in/akhilayadav13)
